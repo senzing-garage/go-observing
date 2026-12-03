@@ -3,14 +3,14 @@ module github.com/senzing-garage/go-observing
 go 1.27.1
 
 require (
-	github.com/senzing-garage/go-helpers v0.7.0
+	github.com/senzing-garage/go-helpers v0.8.0
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
 )
 
 require (
-	go.yaml.in/yaml/v3 v3.0.5 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
